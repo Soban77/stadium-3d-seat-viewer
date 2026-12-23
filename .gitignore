@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Raw source downloads and temporary media
+*.zip
+*.blend
+*.blend1
+*.mtlx
+*.tres
+*.usdc
+*.mp4

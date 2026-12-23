@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-obsidian text-slate-200 font-sans;}
+.hud{@apply bg-panel/85 backdrop-blur-md border border-white/10 rounded-lg;box-shadow:inset 0 1px 0 rgba(255,255,255,.025),0 12px 36px rgba(0,0,0,.2)}
+.btn{@apply border border-white/10 rounded-md px-3 py-1.5 text-xs hover:border-amber transition-colors duration-200;}
+.on{@apply bg-amber text-obsidian border-amber font-semibold shadow-glow;}
+:focus-visible{outline:2px solid #FBBF24;outline-offset:2px}
+.row-in{animation:in .25s ease-out}.animate-panel-in{animation:panel-in .32s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(12px)}}
+@keyframes panel-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
