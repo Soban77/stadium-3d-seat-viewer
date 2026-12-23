@@ -1,6 +1,16 @@
-# Complex3D — Arena Core
+# Stadium 3D Viewer
 
-Arena Core is a stadium seat viewer and booking-flow demo built with React, React Three Fiber, and Three.js. It includes 3D seat selection, an eye-level View From Seat camera, three sample matches, four pricing windows, and per-match demo bookings and seat drafts persisted in browser `localStorage`. This is client-side demo persistence, not a server booking service.
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Stadium-amber?style=for-the-badge)](https://stadium-3d-viewer.vercel.app/)
+
+Open the [live stadium viewer](https://stadium-3d-viewer.vercel.app/).
+
+## Repository
+
+GitHub: [Soban77/stadium-3d-seat-viewer](https://github.com/Soban77/stadium-3d-seat-viewer) (current remote repository name).
+
+Arena Core is a stadium seat viewer and booking-flow demo built with React, React Three Fiber, and Three.js. It includes 3D seat selection and eye-level View From Seat views, three fixtures, and four pricing windows. Per-match seat drafts and demo bookings persist in browser `localStorage`; stored JSON is parsed safely and shape-validated, and the Inspector provides a current-match demo booking reset. This is client-side demo persistence, not a server booking service.
 
 ## Local setup
 
@@ -17,7 +27,7 @@ npm run build
 
 ## Optional PBR textures
 
-External maps are optional. Put JPG files under `public/textures/` using these paths:
+`src/components/SurfaceMaps.jsx` loads external PBR maps optionally. Put JPG files under `public/textures/` using these paths:
 
 ```text
 public/textures/concrete/{albedo,normal,roughness,ao}.jpg
@@ -31,6 +41,6 @@ Each map loads independently; missing files fall back to generated procedural te
 
 1. Push the repository to GitHub.
 2. Import the repository in Vercel and keep the detected Vite settings (build command `npm run build`, output directory `dist`).
-3. Deploy. No environment variables are required by this app.
+3. Deploy. `vercel.json` rewrites app routes to `index.html` for Vite SPA routing. No `.env` file or environment variables are required by this app.
 
 Seat selections and demo bookings live in each browser's localStorage and are not shared between visitors or devices.
